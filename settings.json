@@ -1,0 +1,20 @@
+{
+    "profiles": {
+        "sigma": {
+            "file": "C://Users/Nikita",
+            "type": 2,
+            "time_for_row": 5,
+            "spliter": null,
+            "speed": 120,
+            "font_size": 50
+        },
+        "omega": {
+        "file": "C://Users/Nikita",
+        "type": null,
+        "time_for_row": null,
+        "spliter": null,
+        "speed": null,
+        "font_size": null
+        }
+    }
+}
